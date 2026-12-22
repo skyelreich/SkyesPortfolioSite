@@ -1,6 +1,6 @@
 # Skye Reich — Portfolio
 
-A single-page portfolio for interdisciplinary artist **Skye Reich**, covering three projects — *Atlas*, *Woman in a Burning World*, and *A Community Garden Without Community* — built on Skye's own research & design system.
+A single-page portfolio for interdisciplinary artist **Skye Reich**, covering three projects and Selected works — *Atlas*, *Woman in a Burning World*, and *A Community Garden Without Community* — built on Skye's own research & design system.
 
 Plain static site: one HTML file, web fonts, and optimized images. No build step.
 
